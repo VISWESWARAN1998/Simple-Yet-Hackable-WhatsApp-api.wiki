@@ -12,4 +12,4 @@ How to make the script work:
 1. clone the repository.
 2. copy whatsapp.py and emojies.json to your project folder.
 3. Download the latest version of the chrome-driver [here](http://chromedriver.chromium.org/downloads) and place it where your whatsapp.py is present or you can add chrome-driver to your PATH.
-4. That's it the you can use the API with no problem
+4. That's it you can use the API with no problem
